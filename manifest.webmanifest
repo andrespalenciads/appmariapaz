@@ -1,0 +1,17 @@
+{
+  "name": "Maríapaz English",
+  "short_name": "English",
+  "description": "Aprende inglés jugando: canciones, juegos y plan de 12 semanas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF7EA",
+  "theme_color": "#7C4DFF",
+  "lang": "es",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
